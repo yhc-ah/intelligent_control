@@ -1,0 +1,2 @@
+../Core/Src/flash.c:7:6:Flash_SaveConfig	48	static
+../Core/Src/flash.c:31:6:Flash_LoadConfig	24	static

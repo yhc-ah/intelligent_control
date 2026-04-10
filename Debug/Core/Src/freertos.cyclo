@@ -1,0 +1,5 @@
+../Core/Src/freertos.c:67:6:vApplicationGetIdleTaskMemory	1
+../Core/Src/freertos.c:79:6:VoiceTask	2
+../Core/Src/freertos.c:97:6:SceneTask	2
+../Core/Src/freertos.c:111:6:DisplayTask	1
+../Core/Src/freertos.c:129:6:DeviceTask	2

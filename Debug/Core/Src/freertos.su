@@ -1,0 +1,5 @@
+../Core/Src/freertos.c:67:6:vApplicationGetIdleTaskMemory	24	static
+../Core/Src/freertos.c:79:6:VoiceTask	24	static
+../Core/Src/freertos.c:97:6:SceneTask	16	static
+../Core/Src/freertos.c:111:6:DisplayTask	16	static
+../Core/Src/freertos.c:129:6:DeviceTask	16	static
